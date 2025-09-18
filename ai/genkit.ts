@@ -7,7 +7,7 @@ let aiInstance: any; // Use 'any' to allow for undefined in case of failure
 
 // Directly use the provided API key for prototyping purposes.
 // WARNING: For production, use environment variables set in your deployment environment.
-const apiKey = "AIzaSyDPgz7mKOnlqmxC7Z1QoFgqK0b6otD-8BI";
+const apiKey = "";
 
 try {
   console.log('<<<<<<<<<< [Genkit Core - src/ai/genkit.ts] Attempting to initialize Genkit with googleAI plugin... >>>>>>>>>>');
