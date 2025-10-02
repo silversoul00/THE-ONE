@@ -54,37 +54,36 @@ export default function FestLandingPage() {
     const logInButtonHref = "/signin";
 
     return (
-        <HeroSection
-        title="Welcome to THE FEST Platform"
-        subtitle={{
-            regular: "Your ultimate destination for ",
-            gradient: "college festival management & engagement.",
-        }}
-        description="Discover events, manage your participation, connect with sponsors, and leverage AI-powered insights to make every fest a massive success. Sign up or log in to get started!"
-        ctaText="Get Started"
-        ctaHref={heroCtaHref}
-        bottomImage={{
-            light: "https://placehold.co/1200x600.png?text=Fest+Celebration+Light",
-            dark: "https://placehold.co/1200x600.png?text=Fest+Celebration+Dark",
-            lightHint: "fest celebration students",
-            darkHint: "night fest lights",
-        }}
-        gridOptions={{
-            angle: 75,
-            opacity: 0.3,
-            cellSize: 40,
-            lightLineColor: "rgba(120, 119, 198, 0.2)",
-            darkLineColor: "rgba(120, 119, 198, 0.15)",
-        }}
-        >
-            <div className="mt-8 flex justify-center gap-4">
-                <Button asChild size="lg">
-                    <Link href={signUpButtonHref}>Sign Up Now</Link> 
-                </Button>
-                <Button asChild variant="outline" size="lg">
-                    <Link href={logInButtonHref}>Log In</Link>
-                </Button>
-            </div>
-        </HeroSection>
-    );
-}
+  <HeroSection
+    title="Welcome to THE FEST Platform"
+    subtitle={{
+      regular: "Your ultimate destination for ",
+      gradient: "college festival management & engagement.",
+    }}
+    description="Discover events, manage your participation, connect with sponsors, and leverage AI-powered insights to make every fest a massive success. Sign up or log in to get started!"
+    ctaText="Get Started"
+    ctaHref={heroCtaHref}
+    bottomImage={{
+      light: "https://placehold.co/1200x600.png?text=Fest+Celebration+Light",
+      dark: "https://placehold.co/1200x600.png?text=Fest+Celebration+Dark",
+      lightHint: "fest celebration students",
+      darkHint: "night fest lights",
+    }}
+    gridOptions={{
+      angle: 75,
+      opacity: 0.3,
+      cellSize: 40,
+      lightLineColor: "rgba(120, 119, 198, 0.2)",
+      darkLineColor: "rgba(120, 119, 198, 0.15)",
+    }}
+  >
+    <div className="mt-8 flex justify-center gap-4">
+      <Button asChild size="lg">
+        <Link href={signUpButtonHref}>Sign Up Now</Link>
+      </Button>
+      <Button asChild size="lg" variant="outline">
+        <Link href={logInButtonHref}>Log In</Link>
+      </Button>
+    </div>
+  </HeroSection>
+);
